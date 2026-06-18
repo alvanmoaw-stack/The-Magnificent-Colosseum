@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Magnificent Colosseum - Ancient Rome's Greatest Wonder</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="image/ChatGPT Image Jun 18, 2026, 10_09_41 PM.png">
+    <link rel="shortcut icon" type="image/jpeg" href="image/ChatGPT Image Jun 18, 2026, 10_09_41 PM.png">
+    <link rel="apple-touch-icon" href="image/ChatGPT Image Jun 18, 2026, 10_09_41 PM.png">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Colosseum</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#facts" class="nav-link">Facts</a></li>
+                <li><a href="#timeline" class="nav-link">Timeline</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background" id="heroBackground"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title" data-aos="fade-up">The Magnificent Colosseum</h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="100">
+                Step into the grandeur of Ancient Rome's most iconic amphitheater, where history echoes through millennia
+            </p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="200">
+                <button class="btn btn-primary" onclick="scrollToSection('#about')">Explore History</button>
+                <button class="btn btn-secondary" onclick="scrollToSection('#gallery')">Virtual Tour</button>
+            </div>
+            <div class="floating-element" id="floatingElement">
+                <div class="circle-1"></div>
+                <div class="circle-2"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-dot"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>About the Colosseum</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-image" data-aos="fade-right">
+                    <div class="image-frame">
+                        <img src="image/Coliseo Romano.jpeg" alt="The Colosseum of Rome" class="about-image-img">
+                    </div>
+                </div>
+                <div class="about-text" data-aos="fade-left">
+                    <h3>A Monument to Roman Engineering</h3>
+                    <p>
+                        Built between 72 and 80 AD under the Flavian dynasty, the Colosseum stands as the largest amphitheater ever built. 
+                        This architectural marvel once seated approximately 50,000 spectators and hosted gladiatorial contests, wild beast hunts, 
+                        and mock naval battles.
+                    </p>
+                    <p>
+                        The Colosseum's construction employed innovative Roman engineering techniques, including a sophisticated system of 
+                        vaults and arches that distributed the massive weight of the structure. Made primarily of travertine limestone, tuff, 
+                        and brick-faced concrete, this monument has endured for nearly two millennia.
+                    </p>
+                    <div class="highlight-box">
+                        <span class="highlight-icon">•</span>
+                        <p>Today, the Colosseum remains one of the most recognizable symbols of Imperial Rome and a testament to the ingenuity of ancient Roman architects and engineers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facts Section -->
+    <section class="facts" id="facts">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Key Facts & Figures</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="facts-grid">
+                <div class="fact-card" data-aos="zoom-in">
+                    <div class="fact-icon">⬢</div>
+                    <h3>Year Completed</h3>
+                    <div class="fact-number" data-target="80">80</div>
+                    <p>AD</p>
+                </div>
+                <div class="fact-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="fact-icon">◈</div>
+                    <h3>Seating Capacity</h3>
+                    <div class="fact-number" data-target="50000">50,000</div>
+                    <p>Spectators</p>
+                </div>
+                <div class="fact-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="fact-icon">▬</div>
+                    <h3>Height</h3>
+                    <div class="fact-number" data-target="48">48</div>
+                    <p>Meters</p>
+                </div>
+                <div class="fact-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="fact-icon">●</div>
+                    <h3>UNESCO Status</h3>
+                    <div class="fact-number">✓</div>
+                    <p>World Heritage</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="timeline" id="timeline">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Historical Timeline</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="timeline-content">
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content-box">
+                        <h4>72 AD</h4>
+                        <h5>Construction Begins</h5>
+                        <p>Emperor Vespasian orders the construction of the amphitheater on the site of Nero's Golden House.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content-box">
+                        <h4>80 AD</h4>
+                        <h5>Grand Inauguration</h5>
+                        <p>Emperor Titus inaugurates the Colosseum with 100 days of games featuring thousands of animals.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content-box">
+                        <h4>1349 AD</h4>
+                        <h5>Damage & Decay</h5>
+                        <p>A major earthquake damages the southern side; the structure is repurposed for various uses.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content-box">
+                        <h4>1823 AD</h4>
+                        <h5>Restoration Era</h5>
+                        <p>Pope Pius VII begins efforts to conserve and restore the ancient monument.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content-box">
+                        <h4>1980 AD</h4>
+                        <h5>UNESCO Recognition</h5>
+                        <p>The Colosseum is recognized as a UNESCO World Heritage Site.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content-box">
+                        <h4>Present</h4>
+                        <h5>Modern Wonder</h5>
+                        <p>The Colosseum welcomes over 7 million visitors annually, remaining a symbol of Roman magnificence.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Visual Journey</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="fade-up" onclick="openLightbox(0)">
+                    <div class="gallery-image">
+                        <img src="image/Colosseum Sunset View.jpeg" alt="Colosseum Exterior View" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="view-icon">+</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100" onclick="openLightbox(1)">
+                    <div class="gallery-image">
+                        <img src="image/Coliseu, Roma, Itália.jpeg" alt="Colosseum Sunset View" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="view-icon">+</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="150" onclick="openLightbox(2)">
+                    <div class="gallery-image">
+                        <img src="image/Ancient Rome Colosseum Print - Imperial History Wall Art (Digital Download).jpeg" alt="Colosseum Night Illumination" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="view-icon">+</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="200" onclick="openLightbox(3)">
+                    <div class="gallery-image">
+                        <img src="image/_ (1).jpeg" alt="Colosseum Detailed Architecture" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="view-icon">+</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="250" onclick="openLightbox(4)">
+                    <div class="gallery-image">
+                        <img src="image/_ (25).jpeg" alt="Colosseum Ancient Corridors" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="view-icon">+</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="300" onclick="openLightbox(5)">
+                    <div class="gallery-image">
+                        <img src="image/Inside Colosseum.jpeg" alt="Inside Colosseum" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="view-icon">+</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <div class="lightbox-counter" style="position: fixed; top: 20px; left: 50%; transform: translateX(-50%); color: white; font-size: 1.5rem; z-index: 2003; background: rgba(0,0,0,0.5); padding: 10px 30px; border-radius: 25px; font-weight: bold;">
+            <span id="currentImageNumber">1</span> / <span id="totalImages">6</span>
+        </div>
+        <div class="lightbox-content">
+            <div class="lightbox-image"></div>
+        </div>
+        <div class="lightbox-nav">
+            <button class="nav-btn prev-btn">❮</button>
+            <button class="nav-btn next-btn">❯</button>
+        </div>
+    </div>
+
+    <!-- Visitor Experience Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Visitor Experience</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-aos="fade-up">
+                    <div class="testimonial-header">
+                        <div class="rating">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "Standing before the Colosseum was breathtaking. The scale and grandeur exceed all expectations. A must-visit monument!"
+                    </p>
+                    <p class="testimonial-author">— Sarah Mitchell, London</p>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-header">
+                        <div class="rating">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "The history embedded in every stone is palpable. Our guide's insights brought the ancient games to life. Unforgettable!"
+                    </p>
+                    <p class="testimonial-author">— Marco Rossi, Milan</p>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-header">
+                        <div class="rating">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "The Colosseum is more magnificent in person than in any photograph. A true architectural masterpiece that stands the test of time."
+                    </p>
+                    <p class="testimonial-author">— Emma D Tukam, Sydney</p>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="testimonial-header">
+                        <div class="rating">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "Walking through the same corridors as ancient Romans gave me goosebumps. The energy and history are palpable throughout."
+                    </p>
+                    <p class="testimonial-author">— David Chen, Tokyo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Colosseum</h4>
+                    <p>Exploring the grandeur and history of Ancient Rome's greatest monument.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#facts">Facts</a></li>
+                        <li><a href="#timeline">Timeline</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="https://en.wikipedia.org/wiki/Colosseum" target="_blank">Wikipedia</a></li>
+                        <li><a href="https://www.worldhistory.org/colosseum/" target="_blank">World History</a></li>
+                        <li><a href="https://www.britannica.com/topic/Colosseum" target="_blank">Britannica</a></li>
+                        <li><a href="https://www.nationalgeographic.com" target="_blank">Nat Geo</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 The Magnificent Colosseum. All rights reserved. | Celebrating Ancient Roman Heritage</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

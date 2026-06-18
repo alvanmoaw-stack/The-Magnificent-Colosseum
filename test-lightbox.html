@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lightbox Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 50px;
+            background: #f0f0f0;
+        }
+        button {
+            padding: 20px 40px;
+            font-size: 18px;
+            cursor: pointer;
+            background: #D4AF37;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            margin: 10px;
+        }
+        button:hover {
+            background: #8B6F47;
+        }
+        .lightbox {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+        }
+        .lightbox.active {
+            display: flex;
+        }
+        .lightbox-content {
+            position: relative;
+            max-width: 90%;
+            max-height: 90vh;
+        }
+        .lightbox-image {
+            max-width: 800px;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .lightbox-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .lightbox-close {
+            position: fixed;
+            top: 20px;
+            right: 40px;
+            color: white;
+            font-size: 50px;
+            cursor: pointer;
+            background: rgba(0,0,0,0.5);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2002;
+        }
+        .lightbox-nav {
+            position: fixed;
+            top: 50%;
+            left: 0;
+            right: 0;
+            transform: translateY(-50%);
+            display: flex;
+            justify-content: space-between;
+            padding: 0 20px;
+            pointer-events: none;
+            z-index: 2001;
+        }
+        .nav-btn {
+            background: rgba(212, 175, 55, 0.8);
+            color: white;
+            border: none;
+            font-size: 30px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            cursor: pointer;
+            pointer-events: all;
+        }
+        .nav-btn:hover {
+            background: rgba(212, 175, 55, 1);
+        }
+        .info {
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Lightbox Navigation Test</h1>
+    
+    <div class="info">
+        <h2>Instructions:</h2>
+        <ol>
+            <li>Click "Open Lightbox" button</li>
+            <li>Try clicking the ❮ and ❯ buttons</li>
+            <li>Check console for logs (F12)</li>
+            <li>Try arrow keys (Left/Right)</li>
+            <li>Try ESC to close</li>
+        </ol>
+    </div>
+    
+    <button onclick="testOpenLightbox(0)">Open Lightbox - Image 1</button>
+    <button onclick="testOpenLightbox(2)">Open Lightbox - Image 3</button>
+    
+    <!-- Lightbox -->
+    <div class="lightbox" id="testLightbox">
+        <span class="lightbox-close" id="closeBtn">&times;</span>
+        <div class="lightbox-content">
+            <div class="lightbox-image">
+                <img id="lightboxImg" src="image/Coliseo Romano.jpeg" alt="Test Image">
+                <p id="imageTitle" style="text-align:center; margin-top:10px;"></p>
+            </div>
+        </div>
+        <div class="lightbox-nav">
+            <button class="nav-btn" id="prevBtn">❮</button>
+            <button class="nav-btn" id="nextBtn">❯</button>
+        </div>
+    </div>
+    
+    <script>
+        // Test data
+        const testImages = [
+            { src: 'image/Coliseo Romano.jpeg', title: 'Image 1 - Normal' },
+            { src: 'image/Coliseo Romano.jpeg', title: 'Image 2 - Sepia' },
+            { src: 'image/Coliseo Romano.jpeg', title: 'Image 3 - Bright' },
+            { src: 'image/Coliseo Romano.jpeg', title: 'Image 4 - Dark' },
+            { src: 'image/Coliseo Romano.jpeg', title: 'Image 5 - Contrast' },
+            { src: 'image/Coliseo Romano.jpeg', title: 'Image 6 - Grayscale' },
+        ];
+        
+        let currentIndex = 0;
+        
+        function testOpenLightbox(index) {
+            console.log('Opening lightbox at index:', index);
+            currentIndex = index;
+            updateImage();
+            document.getElementById('testLightbox').classList.add('active');
+        }
+        
+        function testCloseLightbox() {
+            console.log('Closing lightbox');
+            document.getElementById('testLightbox').classList.remove('active');
+        }
+        
+        function updateImage() {
+            console.log('Updating to index:', currentIndex);
+            const img = document.getElementById('lightboxImg');
+            const title = document.getElementById('imageTitle');
+            
+            img.src = testImages[currentIndex].src;
+            title.textContent = testImages[currentIndex].title;
+            
+            // Apply filter based on index
+            const filters = [
+                'none',
+                'sepia(0.3) contrast(1.1)',
+                'brightness(1.2) saturate(1.3)',
+                'brightness(0.8) contrast(1.2)',
+                'contrast(1.3) saturate(0.9)',
+                'grayscale(0.5)'
+            ];
+            img.style.filter = filters[currentIndex];
+        }
+        
+        function nextImage() {
+            console.log('Next clicked - current:', currentIndex);
+            currentIndex = (currentIndex + 1) % testImages.length;
+            console.log('New index:', currentIndex);
+            updateImage();
+        }
+        
+        function previousImage() {
+            console.log('Previous clicked - current:', currentIndex);
+            currentIndex = (currentIndex - 1 + testImages.length) % testImages.length;
+            console.log('New index:', currentIndex);
+            updateImage();
+        }
+        
+        // Event listeners
+        document.getElementById('closeBtn').addEventListener('click', function(e) {
+            console.log('Close button clicked');
+            e.stopPropagation();
+            testCloseLightbox();
+        });
+        
+        document.getElementById('prevBtn').addEventListener('click', function(e) {
+            console.log('Prev button clicked');
+            e.stopPropagation();
+            previousImage();
+        });
+        
+        document.getElementById('nextBtn').addEventListener('click', function(e) {
+            console.log('Next button clicked');
+            e.stopPropagation();
+            nextImage();
+        });
+        
+        // Keyboard support
+        document.addEventListener('keydown', function(e) {
+            const lightbox = document.getElementById('testLightbox');
+            if (lightbox.classList.contains('active')) {
+                if (e.key === 'ArrowRight') {
+                    console.log('Arrow Right pressed');
+                    nextImage();
+                } else if (e.key === 'ArrowLeft') {
+                    console.log('Arrow Left pressed');
+                    previousImage();
+                } else if (e.key === 'Escape') {
+                    console.log('ESC pressed');
+                    testCloseLightbox();
+                }
+            }
+        });
+        
+        // Click outside to close
+        document.getElementById('testLightbox').addEventListener('click', function(e) {
+            if (e.target === this) {
+                console.log('Clicked outside');
+                testCloseLightbox();
+            }
+        });
+        
+        console.log('Test page loaded successfully');
+        console.log('Total images:', testImages.length);
+    </script>
+</body>
+</html>
